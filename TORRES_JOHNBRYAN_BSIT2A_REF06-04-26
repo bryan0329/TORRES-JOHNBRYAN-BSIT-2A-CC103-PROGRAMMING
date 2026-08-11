@@ -16,3 +16,25 @@ new_color = input("Blue: ")
 user_profile = Profile(new_name, new_age, new_address, new_color)
 
 print(user_profile.get_summary())
+
+name = "John Bryan Torres"
+age = 21
+height = 5.6
+color = "Purple"
+
+print(f"name: {name}")
+print(f"height: {height}")
+print("fav color: {color}")
+
+print("-" = 1)
+
+class Profile:
+    def introduce(self):
+    name = ("John Bryan Torres")
+    age = (19)
+    height = (5.6)
+    favcolor = ("Purple")
+    print("My name is " + name ". I am " +. My height is " +. height + "cm, and My favorite color is" + fav color + ".")
+
+p = Profile()
+p.introduce()
